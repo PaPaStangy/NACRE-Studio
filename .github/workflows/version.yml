@@ -1,0 +1,26 @@
+# Fabrique l'installateur et publie la version quand une étiquette v1.2.3 arrive.
+name: Version
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  fabrique:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: sudo apt-get update && sudo apt-get install -y mingw-w64 mingw-w64-tools nlohmann-json3-dev nsis zip unzip
+      - name: Vérifier le numéro
+        run: test "v$(tr -d ' \n' < VERSION)" = "$GITHUB_REF_NAME"
+      - name: Fabriquer
+        run: ./compile.sh
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # Brouillon d'abord : la version n'est visible qu'une fois les fichiers en place.
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "Nacre Studio $(cat VERSION)" --notes-file NOUVEAUTES.md \
+            sortie/Nacre-Studio-Installation.exe sortie/Nacre-Studio-code-source.zip
+          gh release edit "$GITHUB_REF_NAME" --draft=false --latest

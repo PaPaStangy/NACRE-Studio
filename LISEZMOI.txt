@@ -1,0 +1,17 @@
+NACRE STUDIO @VERSION@ (version d'essai)
+
+Lancer : menu Démarrer, Nacre Studio.
+Vidéos : dossier Vidéos, Nacre Studio.
+Touches pendant le jeu : Ctrl+Maj+F9 enregistrer, F10 repère, F11 garder le moment, F12 micro.
+
+Tes clés de stream sont chiffrées par Windows sur ton PC (dossier %APPDATA%\Nacre Studio).
+Elles partent seulement vers la plateforme que tu as choisie.
+
+Nacre Studio utilise le moteur libre d'OBS Studio 33.0.3. Il n'est ni fait ni soutenu par l'équipe d'OBS.
+Mises à jour et code : https://github.com/PaPaStangy/NACRE-Studio
+Licence : GPL version 2 ou ultérieure (LICENCE.txt). Le code source est dans le dossier code-source.
+Si tu donnes ce logiciel à quelqu'un, donne-lui aussi ce code source.
+Code source du moteur : https://github.com/obsproject/obs-studio/tree/33.0.3
+Comprend aussi FFmpeg, x264, libcurl, zlib, SRT et librist, livrés avec OBS Studio, et nlohmann/json (MIT) et stb_truetype (domaine public).
+Analyse de la webcam : libfacedetection de Shiqi Yu (licence BSD, texte dans LICENCE-VISAGE.txt). Tout se passe sur ton PC.
+Police Onest (SIL Open Font License).
