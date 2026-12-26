@@ -1,3 +1,5 @@
-- Dans Direct, un petit mixeur relié à Nacre montre ton son en direct : micro, jeu, vocal et musique. Tu peux régler le volume et couper chaque son.
-- Dans Mes vidéos, un tableau liste tes enregistrements. Tu peux les lire, les retrouver dans leur dossier ou les mettre à la corbeille.
-- Avec une GoXLR, le bouton du micro marche maintenant dans Nacre Studio.
+- Toutes tes scènes sont sur la page Direct, avec leur image. Tu peux en ajouter, les copier, les renommer et les ranger.
+- Le N de Nacre se dessine et coupe l'image en deux quand tu changes de scène. Il y a aussi les barres de couleur et le fondu.
+- Habillage Nacre animé : « Le live va commencer » avec compte à rebours, jeu, discussion, réaction, webcam en grand, pause, souci technique et fin.
+- À ajouter où tu veux : cadre de webcam, bandeau avec ton nom, tchat à l'image, dernier soutien, logo et décor animé.
+- Nouvelles alertes animées, avec un symbole et un air différents pour les suivis, abonnements, dons et raids.
