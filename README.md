@@ -34,7 +34,7 @@ Sous Linux, avec `mingw-w64`, `nlohmann-json3-dev`, `nsis`, `python3`, `unzip`, 
 ./compile.sh
 ```
 
-L'installateur arrive dans `sortie/`. Pour publier une version : changer `VERSION` et `NOUVEAUTES.md`, puis envoyer une étiquette `v1.3.0`. GitHub fabrique et publie l'installateur.
+L'installateur arrive dans `sortie/`. Pour publier une version : changer `NOUVEAUTES.md` et le numéro dans `VERSION`. GitHub fabrique et publie l'installateur.
 
 ## Licence
 
