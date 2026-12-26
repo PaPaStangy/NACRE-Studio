@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Nacre Studio" width="560"></p>
+
 # Nacre Studio
 
 Un logiciel Windows pour streamer et enregistrer tes parties, simple à utiliser. Il s'appuie sur le moteur d'OBS Studio.
