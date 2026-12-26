@@ -1,4 +1,4 @@
 - Nacre Studio ne confond plus un onglet du navigateur avec sa propre fenêtre.
 - Les fenêtres d'installation et de mise à jour sont maintenant les mêmes que dans Nacre.
-- Nacre Studio te prévient quand une nouvelle version existe. Rien ne s'installe sans ton accord.
+- Au lancement, une petite carte discrète te prévient quand une nouvelle version existe. Rien ne s'installe sans ton accord.
 - Pendant une mise à jour, une petite fenêtre montre l'avancement, puis Nacre Studio revient tout seul.
