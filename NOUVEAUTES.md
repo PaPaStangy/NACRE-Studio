@@ -1,4 +1,3 @@
-- Nacre Studio ne confond plus un onglet du navigateur avec sa propre fenêtre.
-- Les fenêtres d'installation et de mise à jour sont maintenant les mêmes que dans Nacre.
-- Au lancement, une petite carte discrète te prévient quand une nouvelle version existe. Rien ne s'installe sans ton accord.
-- Pendant une mise à jour, une petite fenêtre montre l'avancement, puis Nacre Studio revient tout seul.
+- Dans Direct, un petit mixeur relié à Nacre montre ton son en direct : micro, jeu, vocal et musique. Tu peux régler le volume et couper chaque son.
+- Dans Mes vidéos, un tableau liste tes enregistrements. Tu peux les lire, les retrouver dans leur dossier ou les mettre à la corbeille.
+- Avec une GoXLR, le bouton du micro marche maintenant dans Nacre Studio.
