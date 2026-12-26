@@ -1,4 +1,2 @@
-- Nacre Studio cherche ses mises à jour tout seul et les installe quand tu le fermes.
-- Jamais de téléchargement ni d'installation pendant un direct ou une vidéo.
-- Un bouton « Installer » apparaît en haut quand une version est prête.
-- Dans Performances, tu peux couper les mises à jour automatiques ou chercher tout de suite.
+- Nacre Studio a maintenant sa vraie fenêtre. Il ne s'ouvre plus dans le navigateur, même si Edge a été retiré du PC.
+- La fenêtre retient sa taille et sa place, et reste fluide pendant que le moteur démarre.
