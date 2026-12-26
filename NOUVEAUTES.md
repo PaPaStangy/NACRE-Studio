@@ -1,2 +1,3 @@
-- Nacre Studio a maintenant sa vraie fenêtre. Il ne s'ouvre plus dans le navigateur, même si Edge a été retiré du PC.
-- La fenêtre retient sa taille et sa place, et reste fluide pendant que le moteur démarre.
+- Les fenêtres d'installation et de mise à jour sont maintenant les mêmes que dans Nacre.
+- Nacre Studio te prévient quand une nouvelle version existe. Rien ne s'installe sans ton accord.
+- Pendant une mise à jour, une petite fenêtre montre l'avancement, puis Nacre Studio revient tout seul.

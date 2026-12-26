@@ -14,7 +14,7 @@ Un logiciel Windows pour streamer et enregistrer tes parties, simple à utiliser
 - Tchat réuni, titre commun, alertes.
 - Réglage de la webcam avec une analyse automatique.
 - Outils pour les let's play : épisodes, chapitres, son séparé, 30 dernières secondes.
-- Mises à jour automatiques, jamais pendant un direct ou une vidéo.
+- Prévient des nouvelles versions et les installe en un clic, jamais pendant un direct ou une vidéo.
 
 Il se complète avec [Nacre](https://github.com/PaPaStangy/NACRE), le mélangeur de son. Les deux restent séparés.
 
