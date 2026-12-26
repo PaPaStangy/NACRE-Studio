@@ -1,0 +1,4 @@
+- Nacre Studio cherche ses mises à jour tout seul et les installe quand tu le fermes.
+- Jamais de téléchargement ni d'installation pendant un direct ou une vidéo.
+- Un bouton « Installer » apparaît en haut quand une version est prête.
+- Dans Performances, tu peux couper les mises à jour automatiques ou chercher tout de suite.
