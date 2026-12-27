@@ -1,4 +1,4 @@
-- Page Direct à ta façon : tire entre deux blocs pour changer leur taille.
-- Bouton « Disposition » : attrape un bloc pour le déplacer, l'échanger ou le cacher.
-- Quatre dispositions toutes prêtes, et un bouton Annuler.
-- L'aperçu, les vignettes des scènes et les volumes grandissent avec leur bloc.
+- Stream Deck : 17 touches pour piloter Nacre Studio, même en plein jeu.
+- Scènes avec leur photo, direct, enregistrement, micro, webcam, moments forts, repères, alertes, tchat et état du PC.
+- Pour arrêter un direct, il faut garder la touche appuyée : pas de live coupé par erreur.
+- Pour les ajouter : ouvre la page « Stream Deck » dans Nacre Studio, puis « Installer les touches ».
