@@ -1,3 +1,4 @@
-- Scènes et transitions beaucoup plus fluides : l'aperçu passe de 15 à 60 images par seconde.
-- Plus d'à-coups quand tu changes de scène.
-- Au lancement, le même petit avis que dans Nacre te prévient quand une nouvelle version est disponible.
+- Page Direct à ta façon : tire entre deux blocs pour changer leur taille.
+- Bouton « Disposition » : attrape un bloc pour le déplacer, l'échanger ou le cacher.
+- Quatre dispositions toutes prêtes, et un bouton Annuler.
+- L'aperçu, les vignettes des scènes et les volumes grandissent avec leur bloc.
